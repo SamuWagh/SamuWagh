@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="/samruddhi-banner.webp" width="100%" alt="Samruddhi Wagh - Turning Data into Intelligence"/>
+<img src="/samruddhi-banner.webp.png" width="100%" alt="Samruddhi Wagh - Turning Data into Intelligence"/>
 
 <br/>
 
